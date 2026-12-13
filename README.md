@@ -370,7 +370,13 @@ Key components include:
 The dashboard combines model evaluation with business interpretation to make the results easier to understand.
 
 ### Dashboard Preview
+## Power BI Dashboard
 
+The complete interactive Power BI dashboard is available here:
+
+📊 **[View / Download Credit Card Fraud Detection Dashboard (.pbix)](https://drive.google.com/file/d/1ONUBltCaZ-xEU7MqUVVegi6UGvvizpXY/view?usp=sharing)**
+
+**Note:** Download the `.pbix` file and open it using Microsoft Power BI Desktop to explore the interactive reports.
 #### 1. Fraud Overview
 ![Fraud Overview](screenshots/01_Fraud_Overview.png)
 
