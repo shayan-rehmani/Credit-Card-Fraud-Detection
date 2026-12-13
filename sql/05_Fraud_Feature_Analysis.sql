@@ -1,0 +1,81 @@
+
+USE CreditCardFraudDB;
+GO
+
+SELECT
+    'V1' AS FeatureName,
+    CAST(AVG(CASE WHEN Class = 0 THEN V1 END) AS DECIMAL(12, 4)) AS LegitimateAverage,
+    CAST(AVG(CASE WHEN Class = 1 THEN V1 END) AS DECIMAL(12, 4)) AS FraudAverage
+FROM dbo.CreditCardTransactionsData
+
+UNION ALL
+
+SELECT
+    'V2',
+    CAST(AVG(CASE WHEN Class = 0 THEN V2 END) AS DECIMAL(12, 4)),
+    CAST(AVG(CASE WHEN Class = 1 THEN V2 END) AS DECIMAL(12, 4))
+FROM dbo.CreditCardTransactionsData
+
+UNION ALL
+
+SELECT
+    'V3',
+    CAST(AVG(CASE WHEN Class = 0 THEN V3 END) AS DECIMAL(12, 4)),
+    CAST(AVG(CASE WHEN Class = 1 THEN V3 END) AS DECIMAL(12, 4))
+FROM dbo.CreditCardTransactionsData
+
+UNION ALL
+
+SELECT
+    'V4',
+    CAST(AVG(CASE WHEN Class = 0 THEN V4 END) AS DECIMAL(12, 4)),
+    CAST(AVG(CASE WHEN Class = 1 THEN V4 END) AS DECIMAL(12, 4))
+FROM dbo.CreditCardTransactionsData
+
+UNION ALL
+
+SELECT
+    'V10',
+    CAST(AVG(CASE WHEN Class = 0 THEN V10 END) AS DECIMAL(12, 4)),
+    CAST(AVG(CASE WHEN Class = 1 THEN V10 END) AS DECIMAL(12, 4))
+FROM dbo.CreditCardTransactionsData
+
+UNION ALL
+
+SELECT
+    'V12',
+    CAST(AVG(CASE WHEN Class = 0 THEN V12 END) AS DECIMAL(12, 4)),
+    CAST(AVG(CASE WHEN Class = 1 THEN V12 END) AS DECIMAL(12, 4))
+FROM dbo.CreditCardTransactionsData
+
+UNION ALL
+
+SELECT
+    'V14',
+    CAST(AVG(CASE WHEN Class = 0 THEN V14 END) AS DECIMAL(12, 4)),
+    CAST(AVG(CASE WHEN Class = 1 THEN V14 END) AS DECIMAL(12, 4))
+FROM dbo.CreditCardTransactionsData
+
+UNION ALL
+
+SELECT
+    'V16',
+    CAST(AVG(CASE WHEN Class = 0 THEN V16 END) AS DECIMAL(12, 4)),
+    CAST(AVG(CASE WHEN Class = 1 THEN V16 END) AS DECIMAL(12, 4))
+FROM dbo.CreditCardTransactionsData
+
+UNION ALL
+
+SELECT
+    'V17',
+    CAST(AVG(CASE WHEN Class = 0 THEN V17 END) AS DECIMAL(12, 4)),
+    CAST(AVG(CASE WHEN Class = 1 THEN V17 END) AS DECIMAL(12, 4))
+FROM dbo.CreditCardTransactionsData
+
+UNION ALL
+
+SELECT
+    'V18',
+    CAST(AVG(CASE WHEN Class = 0 THEN V18 END) AS DECIMAL(12, 4)),
+    CAST(AVG(CASE WHEN Class = 1 THEN V18 END) AS DECIMAL(12, 4))
+FROM dbo.CreditCardTransactionsData;

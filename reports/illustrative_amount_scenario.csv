@@ -1,0 +1,5 @@
+Decision_Group,Transaction_Count,Total_Transaction_Amount,Average_Transaction_Amount
+False Negative,26,5873.52,225.9046153846154
+False Positive,3,119.89,39.96333333333333
+True Negative,56648,5025006.0,88.70579720378477
+True Positive,69,8892.79,128.88101449275365

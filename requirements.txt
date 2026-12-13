@@ -1,0 +1,17 @@
+# Data manipulation and numerical computing
+pandas
+numpy
+
+# Data visualization
+matplotlib
+seaborn
+
+# Machine learning and model evaluation
+scikit-learn
+xgboost
+
+# Model serialization
+joblib
+
+# Progress bars during model training
+tqdm
